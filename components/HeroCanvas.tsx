@@ -83,7 +83,7 @@ export default function HeroCanvas() {
   return (
     <>
       <canvas ref={ref} aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
-      <p aria-hidden="true" style={{ position: "absolute", right: 16, bottom: 12, margin: 0, fontFamily: "var(--font-pixel)", fontSize: 12, color: "#FFD23F", background: "#0A0820", padding: "6px 10px", border: "2px solid #FFD23F" }}>
+      <p aria-hidden="true" style={{ position: "absolute", right: 16, bottom: 12, margin: 0, fontFamily: "var(--font-pixel)", fontSize: 16, color: "#FFD23F", background: "#0A0820", padding: "6px 10px", border: "2px solid #FFD23F" }}>
         SCORE {String(score).padStart(6, "0")}
       </p>
     </>
